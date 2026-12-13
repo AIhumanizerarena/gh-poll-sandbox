@@ -1,0 +1,19 @@
+name: chaintest
+on:
+  workflow_dispatch:
+permissions:
+  actions: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: dispatch
+        shell: bash
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          set +e
+          curl -sS -X POST -H "Authorization: Bearer $TOKEN" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/poll8328.yml/dispatches" \
+            -d '{"ref":"main"}' -w 'dispatch HTTP %{http_code}\n' | tee -a "$GITHUB_STEP_SUMMARY"
