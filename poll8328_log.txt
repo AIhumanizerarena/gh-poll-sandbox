@@ -365,3 +365,165 @@ fetch hunt8154b try13 -> 404 116963
 fetch hunt8154a try13 -> 404 116959
 fetch hunt8154b try14 -> 404 116963
 fetch hunt8154a try14 -> 404 116959
+iter109 Tue Dec 15 08:00:41 UTC 2026 q=200 sz=140716 [x-litespeed-cache: hit] idx=503 sz2=807 [] marker=1139312
+*** MARKER CHANGED 1138807 -> 1139312 ***
+*** DYNAMIC RECOVERED iter109 Tue Dec 15 08:00:41 UTC 2026 ***
+oracle-true -> 503 t=0.119464 sz=807
+oracle-sleep7 -> 503 t=0.159207 sz=807
+<!DOCTYPE html>
+<html style="height:100%">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<title> 503 Service Unavailable
+</title><style>@media (prefers-color-scheme:dark){body{background-color:#000!important}}</style></head>
+<body style="color: #444; margin:0;font: normal 14px/20px Arial, Helvetica, sans-serif; height:100%; background-color: #fff;
+hunt-trigger -> 503 sz=807 t=0.128653
+<!DOCTYPE html>
+<html style="height:100%">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<title> 503 Service Unavailable
+</title><style>@media (prefers-color-scheme:dark){body{background-color:#000!important}}</style></head>
+<body style="color: #444; margin:0;font: normal 14px/20px Arial, Helvetica, sans-serif; height:100%; background-color: #fff;">
+<div style="height:auto; min-height:100%; ">     <div style="text-align: center; width:800px; margin-left: -400px; position:absolute; top: 30%; left:50%;">
+        <h1 style="margin:0; font-size:150px; line-height:150px; font-weight:bold;">503</h1>
+<h2 style="margin-top:20px;font-size: 30px;">Service Unavailable
+</h2>
+<p>The server is temporarily busy, try again later!</p>
+</div></div></body><
+fetch hunt8154b try1 -> 404 116963
+fetch hunt8154a try1 -> 404 116959
+fetch hunt8154b try2 -> 404 116963
+fetch hunt8154a try2 -> 404 116959
+fetch hunt8154b try3 -> 404 116963
+fetch hunt8154a try3 -> 404 116959
+fetch hunt8154b try4 -> 404 116963
+fetch hunt8154a try4 -> 404 116959
+fetch hunt8154b try5 -> 404 116963
+fetch hunt8154a try5 -> 404 116959
+fetch hunt8154b try6 -> 404 116963
+fetch hunt8154a try6 -> 404 116959
+fetch hunt8154b try7 -> 404 116963
+fetch hunt8154a try7 -> 404 116959
+fetch hunt8154b try8 -> 404 116963
+fetch hunt8154a try8 -> 404 116959
+fetch hunt8154b try9 -> 404 116963
+fetch hunt8154a try9 -> 404 116959
+fetch hunt8154b try10 -> 404 116963
+fetch hunt8154a try10 -> 404 116959
+fetch hunt8154b try11 -> 404 116963
+fetch hunt8154a try11 -> 404 116959
+fetch hunt8154b try12 -> 404 116963
+fetch hunt8154a try12 -> 404 116959
+fetch hunt8154b try13 -> 404 116963
+fetch hunt8154a try13 -> 404 116959
+fetch hunt8154b try14 -> 404 116963
+fetch hunt8154a try14 -> 404 116959
+iter110 Tue Dec 15 08:06:15 UTC 2026 q=200 sz=140716 [x-litespeed-cache: hit] idx=503 sz2=807 [] marker=1139312
+*** MARKER CHANGED 1138807 -> 1139312 ***
+*** DYNAMIC RECOVERED iter110 Tue Dec 15 08:06:15 UTC 2026 ***
+oracle-true -> 503 t=0.112569 sz=807
+oracle-sleep7 -> 503 t=0.242702 sz=807
+<!DOCTYPE html>
+<html style="height:100%">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<title> 503 Service Unavailable
+</title><style>@media (prefers-color-scheme:dark){body{background-color:#000!important}}</style></head>
+<body style="color: #444; margin:0;font: normal 14px/20px Arial, Helvetica, sans-serif; height:100%; background-color: #fff;
+hunt-trigger -> 503 sz=807 t=0.160392
+<!DOCTYPE html>
+<html style="height:100%">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<title> 503 Service Unavailable
+</title><style>@media (prefers-color-scheme:dark){body{background-color:#000!important}}</style></head>
+<body style="color: #444; margin:0;font: normal 14px/20px Arial, Helvetica, sans-serif; height:100%; background-color: #fff;">
+<div style="height:auto; min-height:100%; ">     <div style="text-align: center; width:800px; margin-left: -400px; position:absolute; top: 30%; left:50%;">
+        <h1 style="margin:0; font-size:150px; line-height:150px; font-weight:bold;">503</h1>
+<h2 style="margin-top:20px;font-size: 30px;">Service Unavailable
+</h2>
+<p>The server is temporarily busy, try again later!</p>
+</div></div></body><
+fetch hunt8154b try1 -> 404 116963
+fetch hunt8154a try1 -> 404 116959
+fetch hunt8154b try2 -> 404 116963
+fetch hunt8154a try2 -> 404 116959
+fetch hunt8154b try3 -> 404 116963
+fetch hunt8154a try3 -> 404 116959
+fetch hunt8154b try4 -> 404 116963
+fetch hunt8154a try4 -> 404 116959
+fetch hunt8154b try5 -> 404 116963
+fetch hunt8154a try5 -> 404 116959
+fetch hunt8154b try6 -> 404 116963
+fetch hunt8154a try6 -> 404 116959
+fetch hunt8154b try7 -> 404 116963
+fetch hunt8154a try7 -> 404 116959
+fetch hunt8154b try8 -> 404 116963
+fetch hunt8154a try8 -> 404 116959
+fetch hunt8154b try9 -> 404 116963
+fetch hunt8154a try9 -> 404 116959
+fetch hunt8154b try10 -> 404 116963
+fetch hunt8154a try10 -> 404 116959
+fetch hunt8154b try11 -> 404 116963
+fetch hunt8154a try11 -> 404 116959
+fetch hunt8154b try12 -> 404 116963
+fetch hunt8154a try12 -> 404 116959
+fetch hunt8154b try13 -> 404 116963
+fetch hunt8154a try13 -> 404 116959
+fetch hunt8154b try14 -> 404 116963
+fetch hunt8154a try14 -> 404 116959
+iter111 Tue Dec 15 08:11:49 UTC 2026 q=200 sz=140716 [x-litespeed-cache: hit] idx=503 sz2=807 [] marker=1139312
+*** MARKER CHANGED 1138807 -> 1139312 ***
+*** DYNAMIC RECOVERED iter111 Tue Dec 15 08:11:49 UTC 2026 ***
+oracle-true -> 503 t=0.095057 sz=807
+oracle-sleep7 -> 503 t=0.175769 sz=807
+<!DOCTYPE html>
+<html style="height:100%">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<title> 503 Service Unavailable
+</title><style>@media (prefers-color-scheme:dark){body{background-color:#000!important}}</style></head>
+<body style="color: #444; margin:0;font: normal 14px/20px Arial, Helvetica, sans-serif; height:100%; background-color: #fff;
+hunt-trigger -> 503 sz=807 t=0.096381
+<!DOCTYPE html>
+<html style="height:100%">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<title> 503 Service Unavailable
+</title><style>@media (prefers-color-scheme:dark){body{background-color:#000!important}}</style></head>
+<body style="color: #444; margin:0;font: normal 14px/20px Arial, Helvetica, sans-serif; height:100%; background-color: #fff;">
+<div style="height:auto; min-height:100%; ">     <div style="text-align: center; width:800px; margin-left: -400px; position:absolute; top: 30%; left:50%;">
+        <h1 style="margin:0; font-size:150px; line-height:150px; font-weight:bold;">503</h1>
+<h2 style="margin-top:20px;font-size: 30px;">Service Unavailable
+</h2>
+<p>The server is temporarily busy, try again later!</p>
+</div></div></body><
+fetch hunt8154b try1 -> 404 116963
+fetch hunt8154a try1 -> 404 116959
+fetch hunt8154b try2 -> 404 116963
+fetch hunt8154a try2 -> 404 116959
+fetch hunt8154b try3 -> 404 116963
+fetch hunt8154a try3 -> 404 116959
+fetch hunt8154b try4 -> 404 116963
+fetch hunt8154a try4 -> 404 116959
+fetch hunt8154b try5 -> 404 116963
+fetch hunt8154a try5 -> 404 116959
+fetch hunt8154b try6 -> 404 116963
+fetch hunt8154a try6 -> 404 116959
+fetch hunt8154b try7 -> 404 116963
+fetch hunt8154a try7 -> 404 116959
+fetch hunt8154b try8 -> 404 116963
+fetch hunt8154a try8 -> 404 116959
+fetch hunt8154b try9 -> 404 116963
+fetch hunt8154a try9 -> 404 116959
+fetch hunt8154b try10 -> 404 116963
+fetch hunt8154a try10 -> 404 116959
+fetch hunt8154b try11 -> 404 116963
+fetch hunt8154a try11 -> 404 116959
+fetch hunt8154b try12 -> 404 116963
+fetch hunt8154a try12 -> 404 116959
+fetch hunt8154b try13 -> 404 116963
+fetch hunt8154a try13 -> 404 116959
+fetch hunt8154b try14 -> 404 116963
+fetch hunt8154a try14 -> 404 116959
