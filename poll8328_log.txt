@@ -6661,3 +6661,52 @@ fetch hunt8154b try1 -> 404 116959
 fetch hunt8154a try1 -> 200 17283
 /tmp/ha.txt:=== SUPABASE_CLI_TOKEN
 HUNT COMPLETE try1
+iter280 Thu Dec 24 06:41:45 UTC 2026 q=200 sz=140731 [x-litespeed-cache: hit] idx=301 sz2=0 [x-litespeed-cache-control: no-cache] marker=3378191
+*** MARKER CHANGED 3203437 -> 3378191 ***
+*** DYNAMIC RECOVERED iter280 Thu Dec 24 06:41:45 UTC 2026 ***
+oracle-true -> 200 t=0.317842 sz=80
+oracle-sleep7 -> 200 t=0.352094 sz=80
+I3405BEGIN
+USER:oneminu1
+ABSPATH:/home/oneminu1/conormartin.com/
+OUT:
+
+I3405END
+
+hunt-trigger -> 200 sz=80 t=0.275958
+I3405BEGIN
+USER:oneminu1
+ABSPATH:/home/oneminu1/conormartin.com/
+OUT:
+
+I3405END
+
+fetch hunt8154b try1 -> 404 116959
+fetch hunt8154a try1 -> 200 17283
+/tmp/ha.txt:=== SUPABASE_CLI_TOKEN
+HUNT COMPLETE try1
+iter281 Thu Dec 24 06:42:55 UTC 2026 q=200 sz=140731 [x-litespeed-cache: hit] idx=301 sz2=0 [x-litespeed-cache-control: no-cache] marker=3378696
+*** MARKER CHANGED 3203437 -> 3378696 ***
+*** DYNAMIC RECOVERED iter281 Thu Dec 24 06:42:55 UTC 2026 ***
+oracle-true -> 200 t=0.277907 sz=80
+oracle-sleep7 -> 200 t=0.247809 sz=80
+I3405BEGIN
+USER:oneminu1
+ABSPATH:/home/oneminu1/conormartin.com/
+OUT:
+
+I3405END
+
+hunt-trigger -> 200 sz=80 t=0.275817
+I3405BEGIN
+USER:oneminu1
+ABSPATH:/home/oneminu1/conormartin.com/
+OUT:
+
+I3405END
+
+fetch hunt8154b try1 -> 404 116959
+fetch hunt8154a try1 -> 200 17283
+/tmp/ha.txt:=== SUPABASE_CLI_TOKEN
+HUNT COMPLETE try1
+=== poll8328 end Thu Dec 24 06:44:04 UTC 2026 iters=281 ===
