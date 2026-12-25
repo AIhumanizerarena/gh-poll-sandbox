@@ -158,3 +158,29 @@ iter156 Fri Dec 25 01:16:57 UTC 2026 q=200 sz=140731 [x-litespeed-cache: hit] id
 iter157 Fri Dec 25 01:17:44 UTC 2026 q=200 sz=140731 [x-litespeed-cache: hit] idx=301 sz2=0 [x-litespeed-cache-control: no-cache] marker=3896228
 iter158 Fri Dec 25 01:18:30 UTC 2026 q=200 sz=140731 [x-litespeed-cache: hit] idx=301 sz2=0 [x-litespeed-cache-control: no-cache] marker=3896228
 iter159 Fri Dec 25 01:19:17 UTC 2026 q=200 sz=140731 [x-litespeed-cache: hit] idx=301 sz2=0 [x-litespeed-cache-control: no-cache] marker=3896228
+iter160 Fri Dec 25 01:20:04 UTC 2026 q=200 sz=140731 [x-litespeed-cache: hit] idx=301 sz2=0 [x-litespeed-cache-control: no-cache] marker=3896228
+iter161 Fri Dec 25 01:20:50 UTC 2026 q=200 sz=140731 [x-litespeed-cache: hit] idx=301 sz2=0 [x-litespeed-cache-control: no-cache] marker=3896228
+iter162 Fri Dec 25 01:21:36 UTC 2026 q=200 sz=140731 [x-litespeed-cache: hit] idx=301 sz2=0 [x-litespeed-cache-control: no-cache] marker=3903302
+*** MARKER CHANGED 3896228 -> 3903302 ***
+*** DYNAMIC RECOVERED iter162 Fri Dec 25 01:21:36 UTC 2026 ***
+oracle-true -> 200 t=0.153463 sz=80
+oracle-sleep7 -> 200 t=0.198739 sz=80
+I3405BEGIN
+USER:oneminu1
+ABSPATH:/home/oneminu1/conormartin.com/
+OUT:
+
+I3405END
+
+hunt-trigger -> 200 sz=80 t=0.162135
+I3405BEGIN
+USER:oneminu1
+ABSPATH:/home/oneminu1/conormartin.com/
+OUT:
+
+I3405END
+
+fetch hunt8154b try1 -> 404 116963
+fetch hunt8154a try1 -> 200 17283
+/tmp/ha.txt:=== SUPABASE_CLI_TOKEN
+HUNT COMPLETE try1
