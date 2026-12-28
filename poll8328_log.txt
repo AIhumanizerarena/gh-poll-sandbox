@@ -6399,3 +6399,4 @@ fetch hunt8154b try1 -> 404 116959
 fetch hunt8154a try1 -> 200 17283
 /tmp/ha.txt:=== SUPABASE_CLI_TOKEN
 HUNT COMPLETE try1
+=== poll8328 end Mon Dec 28 04:30:49 UTC 2026 iters=267 ===
