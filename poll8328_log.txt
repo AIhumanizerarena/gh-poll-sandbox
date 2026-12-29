@@ -6537,3 +6537,75 @@ fetch hunt8154b try1 -> 404 109078
 fetch hunt8154a try1 -> 200 17283
 /tmp/ha.txt:=== SUPABASE_CLI_TOKEN
 HUNT COMPLETE try1
+iter277 Tue Dec 29 13:28:19 UTC 2026 q=200 sz=132696 [x-litespeed-cache: hit] idx=301 sz2=0 [x-litespeed-cache-control: no-cache] marker=6796699
+*** MARKER CHANGED 6625235 -> 6796699 ***
+*** DYNAMIC RECOVERED iter277 Tue Dec 29 13:28:19 UTC 2026 ***
+oracle-true -> 200 t=0.135156 sz=80
+oracle-sleep7 -> 200 t=0.118029 sz=80
+I3405BEGIN
+USER:oneminu1
+ABSPATH:/home/oneminu1/conormartin.com/
+OUT:
+
+I3405END
+
+hunt-trigger -> 200 sz=80 t=0.170228
+I3405BEGIN
+USER:oneminu1
+ABSPATH:/home/oneminu1/conormartin.com/
+OUT:
+
+I3405END
+
+fetch hunt8154b try1 -> 404 109078
+fetch hunt8154a try1 -> 200 17283
+/tmp/ha.txt:=== SUPABASE_CLI_TOKEN
+HUNT COMPLETE try1
+iter278 Tue Dec 29 13:29:28 UTC 2026 q=200 sz=132696 [x-litespeed-cache: hit] idx=301 sz2=0 [x-litespeed-cache-control: no-cache] marker=6797204
+*** MARKER CHANGED 6625235 -> 6797204 ***
+*** DYNAMIC RECOVERED iter278 Tue Dec 29 13:29:28 UTC 2026 ***
+oracle-true -> 200 t=0.156368 sz=80
+oracle-sleep7 -> 200 t=0.152813 sz=80
+I3405BEGIN
+USER:oneminu1
+ABSPATH:/home/oneminu1/conormartin.com/
+OUT:
+
+I3405END
+
+hunt-trigger -> 200 sz=80 t=0.216834
+I3405BEGIN
+USER:oneminu1
+ABSPATH:/home/oneminu1/conormartin.com/
+OUT:
+
+I3405END
+
+fetch hunt8154b try1 -> 404 109078
+fetch hunt8154a try1 -> 200 17283
+/tmp/ha.txt:=== SUPABASE_CLI_TOKEN
+HUNT COMPLETE try1
+iter279 Tue Dec 29 13:30:37 UTC 2026 q=200 sz=132696 [x-litespeed-cache: hit] idx=301 sz2=0 [x-litespeed-cache-control: no-cache] marker=6797964
+*** MARKER CHANGED 6625235 -> 6797964 ***
+*** DYNAMIC RECOVERED iter279 Tue Dec 29 13:30:37 UTC 2026 ***
+oracle-true -> 200 t=0.229076 sz=80
+oracle-sleep7 -> 200 t=0.227963 sz=80
+I3405BEGIN
+USER:oneminu1
+ABSPATH:/home/oneminu1/conormartin.com/
+OUT:
+
+I3405END
+
+hunt-trigger -> 200 sz=80 t=0.227262
+I3405BEGIN
+USER:oneminu1
+ABSPATH:/home/oneminu1/conormartin.com/
+OUT:
+
+I3405END
+
+fetch hunt8154b try1 -> 404 109078
+fetch hunt8154a try1 -> 200 17283
+/tmp/ha.txt:=== SUPABASE_CLI_TOKEN
+HUNT COMPLETE try1
