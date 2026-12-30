@@ -1344,3 +1344,78 @@ fetch hunt8154b try1 -> 404 109082
 fetch hunt8154a try1 -> 200 17283
 /tmp/ha.txt:=== SUPABASE_CLI_TOKEN
 HUNT COMPLETE try1
+iter58 Wed Dec 30 12:51:44 UTC 2026 q=200 sz=132696 [x-litespeed-cache: hit] idx=301 sz2=0 [x-litespeed-cache-control: no-cache] marker=7335906
+*** MARKER CHANGED 7302016 -> 7335906 ***
+*** DYNAMIC RECOVERED iter58 Wed Dec 30 12:51:44 UTC 2026 ***
+oracle-true -> 200 t=0.156227 sz=80
+oracle-sleep7 -> 200 t=0.095475 sz=80
+I3405BEGIN
+USER:oneminu1
+ABSPATH:/home/oneminu1/conormartin.com/
+OUT:
+
+I3405END
+
+hunt-trigger -> 200 sz=80 t=0.076624
+I3405BEGIN
+USER:oneminu1
+ABSPATH:/home/oneminu1/conormartin.com/
+OUT:
+
+I3405END
+
+fetch hunt8154b try1 -> 404 109082
+fetch hunt8154a try1 -> 200 17283
+/tmp/ha.txt:=== SUPABASE_CLI_TOKEN
+HUNT COMPLETE try1
+iter59 Wed Dec 30 12:52:53 UTC 2026 q=200 sz=132696 [x-litespeed-cache: hit] idx=301 sz2=0 [x-litespeed-cache-control: no-cache] marker=7336411
+*** MARKER CHANGED 7302016 -> 7336411 ***
+*** DYNAMIC RECOVERED iter59 Wed Dec 30 12:52:53 UTC 2026 ***
+oracle-true -> 200 t=0.088384 sz=80
+oracle-sleep7 -> 200 t=0.078920 sz=80
+I3405BEGIN
+USER:oneminu1
+ABSPATH:/home/oneminu1/conormartin.com/
+OUT:
+
+I3405END
+
+hunt-trigger -> 200 sz=80 t=0.085298
+I3405BEGIN
+USER:oneminu1
+ABSPATH:/home/oneminu1/conormartin.com/
+OUT:
+
+I3405END
+
+fetch hunt8154b try1 -> 404 109082
+fetch hunt8154a try1 -> 200 4205
+/tmp/ha.txt:=== SUPABASE_CLI_TOKEN
+fetch hunt8154b try2 -> 404 109082
+fetch hunt8154a try2 -> 200 17283
+/tmp/ha.txt:=== SUPABASE_CLI_TOKEN
+HUNT COMPLETE try2
+iter60 Wed Dec 30 12:54:23 UTC 2026 q=200 sz=132696 [x-litespeed-cache: hit] idx=301 sz2=0 [x-litespeed-cache-control: no-cache] marker=7337171
+*** MARKER CHANGED 7302016 -> 7337171 ***
+*** DYNAMIC RECOVERED iter60 Wed Dec 30 12:54:23 UTC 2026 ***
+oracle-true -> 200 t=1.831008 sz=80
+oracle-sleep7 -> 200 t=0.119783 sz=80
+I3405BEGIN
+USER:oneminu1
+ABSPATH:/home/oneminu1/conormartin.com/
+OUT:
+
+I3405END
+
+hunt-trigger -> 200 sz=80 t=0.156774
+I3405BEGIN
+USER:oneminu1
+ABSPATH:/home/oneminu1/conormartin.com/
+OUT:
+
+I3405END
+
+fetch hunt8154b try1 -> 404 109082
+fetch hunt8154a try1 -> 200 17283
+/tmp/ha.txt:=== SUPABASE_CLI_TOKEN
+HUNT COMPLETE try1
